@@ -13,7 +13,7 @@ I build reproducible machine learning workflows to analyze large-scale open biod
 
 ### 🚀 Featured Open-Source Software
 *   **[biasProxyR](https://CRAN.R-project.org/package=biasProxyR) (Published on CRAN):** An R package that addresses geographic sampling bias in Species Distribution Models for data-poor regions. It generates sampling effort proxies using open-source infrastructure data to prevent models from learning human sampling artifacts.
-*   **[taxaudit](https://github.com/AamnaNaveed/taxaudit):** A publication-grade R package for ontology-mapped botanical trait extraction, agreement auditing, and leakage-free evaluation.
+*   **[taxaudit](https://CRAN.R-project.org/package=taxaudit) (Published on CRAN):** A publication-grade R package for ontology-mapped botanical trait extraction, agreement auditing, and leakage-free evaluation.
 *   **rOpenSci Contributions:** Actively contributed to core biodiversity infrastructure, including bug fixes in `taxize`, documentation improvements in `rgbif`, and reproducible workflows in `spocc`.
 
 ### 🔬 Featured Research Projects
